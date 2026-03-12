@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pixelart Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+@font-face {
+  font-family: 'tan-mon-cheri';
+  src: url('fonts/tan-mon-cheri.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'tan-mon-cheri', sans-serif;
+background:black;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:transparent;
+z-index:1000;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.logo{
+font-size:18px;
+font-weight:500;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-size:15px;
+}
+
+
+/* HERO */
+
+.hero{
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)),
+url("bicycle.png");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-content h2{
+font-size:80px;
+margin-bottom:10px;
+}
+
+.hero-content p{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.btn{
+background:white;
+color:black;
+padding:12px 30px;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+}
+
+
+/* ABOUT */
+
+.about{
+padding:120px 20%;
+text-align:center;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+
+/* GALLERY */
+
+.gallery{
+padding:100px 10%;
+text-align:center;
+}
+
+.gallery h2{
+margin-bottom:40px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery-grid img{
+width:100%;
+filter:grayscale(100%);
+transition:0.3s;
+}
+
+.gallery-grid img:hover{
+filter:grayscale(0%);
+transform:scale(1.05);
+}
+
+
+/* CONTACT */
+
+.contact{
+padding:120px 20%;
+text-align:center;
+}
+
+.contact h2{
+margin-bottom:40px;
+}
+
+/* Glass Form */
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:420px;
+margin:auto;
+padding:35px;
+
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+-webkit-backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,0.15);
+border-radius:15px;
+
+box-shadow:0 8px 30px rgba(0,0,0,0.7);
+}
+
+/* Inputs */
+
+input, textarea{
+padding:14px;
+border-radius:10px;
+border:1px solid rgba(255,255,255,0.15);
+
+background:rgba(255,255,255,0.06);
+color:white;
+
+font-family:Arial;
+outline:none;
+}
+
+/* Placeholder */
+
+input::placeholder,
+textarea::placeholder{
+color:rgba(255,255,255,0.6);
+}
+
+/* Focus effect */
+
+input:focus,
+textarea:focus{
+border:1px solid rgba(255,255,255,0.4);
+background:rgba(255,255,255,0.1);
+}
+
+/* Button */
+
+button{
+padding:14px;
+border-radius:30px;
+border:none;
+
+background:white;
+color:black;
+
+font-weight:bold;
+cursor:pointer;
+
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#ddd;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h1 class="logo">Pixelart...ezeibeifunanya</h1>
+
+<ul class="nav-links">
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+<div class="hero-content">
+<h2>Create. Design. Inspire.</h2>
+<p>Welcome to my pixel world</p>
+
+<a href="#gallery" class="btn">View Gallery</a>
+</div>
+
+</header>
+
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<h2>About Pixelart</h2>
+
+<p>
+Pixelart is a playful portfolio showcasing creative digital artwork,
+illustrations and design experiments.
+</p>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery-grid">
+
+<img src="beach.jpg">
+<img src="alarm.jpg">
+<img src="amazon1.png">
+<img src="girl1.png">
+<img src="girl2.png">
+<img src="flower.jpg">
+<img src="chairs.jpg">
+<img src="armswide.jpg">
+<img src="rose.jpg">
+<img src="beer.png">
+<img src="amazon.png">
+<img src="robot.png">
+<img src="table.jpg">
+<img src="tablebooks.jpg">
+<img src="table.jpg">
+<img src="shoes.png">
+<img src="bicycle.png">
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Contact</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Pixelart Portfolio</p>
+
+</footer>
+
+</body>
+</html>
